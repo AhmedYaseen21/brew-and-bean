@@ -5,6 +5,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
+import { business } from "@/config/business";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -70,6 +71,14 @@ export default function Footer() {
           </div>
 
           <div className="flex items-center gap-6">
+            <a
+  href={business.social.instagram}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-sm transition-opacity hover:opacity-60"
+>
+  Instagram
+</a>
   <p className="text-xs text-[#8b8178]">
     © 2026 Brew & Bean
   </p>

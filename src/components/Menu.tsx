@@ -93,7 +93,7 @@ export default function Menu() {
           </div>
 
           <a
-            href="#contact"
+            href="#menu"
             className="group flex w-fit items-center gap-3 border-b border-[#f3efe8]/30 pb-2 text-sm"
           >
             View full menu

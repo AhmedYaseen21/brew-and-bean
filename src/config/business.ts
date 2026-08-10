@@ -16,8 +16,8 @@ export const business = {
   },
 
   social: {
-    instagram: "#",
-  },
+  instagram: "https://instagram.com/",
+},
 
   established: "2026",
 };
